@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Colour Trading</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#000;
+color:white;
+text-align:center;
+}
+
+/* title */
+
+header{
+padding:20px;
+font-size:36px;
+font-weight:900;
+color:white;
+}
+
+/* hero */
+
+.hero{
+padding:80px 20px;
+}
+
+.hero h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.hero p{
+color:#ccc;
+}
+
+/* bonus */
+
+.bonus{
+margin-top:20px;
+display:inline-block;
+padding:12px 25px;
+background:gold;
+color:black;
+border-radius:8px;
+font-weight:bold;
+}
+
+/* buttons */
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:15px 40px;
+border-radius:30px;
+background:white;
+color:black;
+font-size:18px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+background:gold;
+}
+
+.telegram{
+display:inline-block;
+margin-top:15px;
+padding:14px 35px;
+border-radius:30px;
+background:#0088cc;
+color:white;
+font-size:18px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* features */
+
+.features{
+margin-top:70px;
+padding:40px 20px;
+background:#111;
+}
+
+.features h2{
+margin-bottom:25px;
+}
+
+.feature{
+background:#000;
+border:1px solid #333;
+margin:10px auto;
+padding:15px;
+border-radius:8px;
+width:250px;
+}
+
+/* popup */
+
+.popup{
+position:fixed;
+bottom:20px;
+left:20px;
+background:#111;
+padding:10px 15px;
+border-radius:6px;
+font-size:14px;
+border:1px solid #333;
+}
+
+/* footer */
+
+footer{
+margin-top:60px;
+padding:20px;
+color:#aaa;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+COLOUR TRADING
+</header>
+
+<div class="hero">
+
+<h1>Play & Win Daily</h1>
+
+<p>Predict colour and earn rewards</p>
+
+<div class="bonus">
+₹100 Register Bonus
+</div>
+
+<br>
+
+<a href="https://shorturl.at/8ClIt" class="btn">Register</a>
+
+<br>
+
+<a href="https://t.me/tradetehejdjn" class="telegram">
+Join Telegram
+</a>
+
+</div>
+
+<div class="features">
+
+<h2>Platform Features</h2>
+
+<div class="feature">Fast Colour Prediction</div>
+
+<div class="feature">Instant Withdraw</div>
+
+<div class="feature">₹100 Bonus</div>
+
+<div class="feature">Secure Platform</div>
+
+</div>
+
+<div class="popup" id="winPopup">
+Rahul won ₹500
+</div>
+
+<footer>
+© 2026 Colour Trading
+</footer>
+
+<script>
+
+let players=["Aman","Rahul","Vikas","Sahil","Rohit"];
+let amounts=["₹500","₹1200","₹8500","₹3000","₹750"];
+
+setInterval(()=>{
+
+let name=players[Math.floor(Math.random()*players.length)];
+let amount=amounts[Math.floor(Math.random()*amounts.length)];
+
+document.getElementById("winPopup").innerHTML=
+name+" won "+amount;
+
+},4000)
+
+</script>
+
+</body>
+</html>
